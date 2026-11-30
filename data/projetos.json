@@ -101,33 +101,33 @@
       { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/T13rz/Janosys-Project-Akaer" }
     ]
   },
-   {
-    "id": "JanosLog",
-    "nome": "JanoSys - JanosLog",
-    "imagem": "./img/projetos/Janoslog.png",
-    "categoria": "Projeto Academico",
-    "desc": "Sistema de gerenciamento de normas e notas técnicas com controle de níveis de acesso.",
-    "problema": "Necessidade de centralizar, versionar e controlar o acesso a normas e documentos técnicos internos de forma segura.",
-    "solucao": "Aplicação web desenvolvida em React e TypeScript com interface componentizada e fluxo de permissões por perfil de usuário.",
-    "metodologia": "Trabalho em equipe utilizando metodologia ágil SCRUM, controle de versão com Git e revisão contínua de código.",
-    "desafios": "Modelar o controle de acesso por níveis de permissão e manter a tipagem estrita em TypeScript nos componentes de formulário.",
-    "resultados": "Sistema organizado para gestão documental, reduzindo retrabalho na consulta e atualização de normas.",
-    "hardSkills": [
-      {"nome": "Java", "detalhe": "Implementação de um sistema de Microserviços e rotas de API com Endpoint"},
-      {"nome": "Docker", "detalhe": "Implementação dos Microserviços de forma mais simples para auxiliar na integração" },
-      {"nome": "Spring-Security", "detalhe": "Implementação de Sistema JWT" },
-      {"nome": "Jira", "detalhe": "Criação de Sprints, Tasks, Épicos, acompanhamento de Burndown"}
-    ],
-    "softSkills": [
-      {"nome": "Comunicação Interpessoal", "detalhe": "Devido a problemas na comunicação entre os integrantes do time, busquei e abordei diversas formas de comuinicação para manter meus pares informados sobre o que deve ser feito de forma limpa"},
-      {"nome": "Resolução de Problemas", "detalhe": "Durante uma das Sprints percebi que algumas das Tasks atribuidas geravam dependência entre os desenvolvedores e as reorganizei de forma que retirasse essa dependência e não afetasse as tarefas que já estavam em andamento" },
-      {"nome": "Organização e Planejamento", "detalhe": "Adquirida a partir da experiência quebrando User Storys, gerando tasks e acompanhando o burndown"},
-      {"nome": "Trabalho em equipe", "detalhe": "Realizando a divisão das tasks entre 6 desenvolvedores e auxiliando ativamente nas duvidas recorrentes"},
-      {"nome": "Adaptabilidade", "detalhe":"Devido a diversas alterações no Backlog do Produto foi necessário ajustar ou refazer algumas tasks conforme os requisitos do projeto evoluiram"}
-    ],
-    "tecnologias": ["HTML", "CSS", "TypeScript", "React", "Java", "MySQL", "Docker","ESlint", "Jira", "Git", "Husky", "Spring-Boot", "Spring-Security"],
-    "links": [
-      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/Janosys-Log"}
-    ]
-  }
+  {
+  "id": "JanosysLog",
+  "nome": "Janosys - JanosysLog",
+  "imagem": "./img/projetos/Janoslog.png",
+  "categoria": "Projeto Acadêmico",
+  "desc": "Sistema logístico que melhora o contato entre operador e motorista e gera métricas mensais de rentabilidade e utilização.",
+  "problema": "Operadores contatavam os mesmos motoristas em duplicidade, sem visibilidade da disponibilidade real nem de métricas consolidadas de desempenho.",
+  "solucao": "Aplicação web com back-end em Java (Spring Boot) e front-end em React e TypeScript, com lista de motoristas ordenada por status e tempo de disponibilidade, aviso de contato em andamento, importação de dados via CSV, avaliação de fretes, dashboards e acesso por perfil (gerente e operador).",
+  "metodologia": "Trabalho em equipe de 6 desenvolvedores com metodologia ágil Scrum, controle de versão com Git/GitHub e revisão de código por pull requests.",
+  "desafios": "Reorganizar as tasks no meio da sprint para eliminar dependências entre desenvolvedores, e modelar as regras de disponibilidade dos motoristas e as permissões por perfil.",
+  "resultados": "Projeto em desenvolvimento: já entrega o fluxo de disponibilidade de motoristas, importação via CSV, avaliação de fretes e dashboards por perfil.",
+  "hardSkills": [
+    {"nome": "Java", "detalhe": "Implementação de rotas de API REST com Spring Boot"},
+    {"nome": "Docker", "detalhe": "Containerização dos serviços para padronizar o ambiente de execução do time"},
+    {"nome": "Spring Security", "detalhe": "Implementação de autenticação com JWT"},
+    {"nome": "Jira", "detalhe": "Criação de sprints, tasks e épicos e acompanhamento de burndown"}
+  ],
+  "softSkills": [
+    {"nome": "Comunicação Interpessoal", "detalhe": "Diante de falhas de comunicação no time, adotei diferentes formas de repassar o que deveria ser feito de maneira clara e objetiva"},
+    {"nome": "Resolução de Problemas", "detalhe": "Durante uma sprint, percebi que algumas tasks geravam dependência entre desenvolvedores e as reorganizei para eliminá-la, sem afetar as tarefas já em andamento"},
+    {"nome": "Organização e Planejamento", "detalhe": "Adquirida ao quebrar User Stories em tasks, Definir Prazos de conclusão e acompanhar o burndown"},
+    {"nome": "Trabalho em equipe", "detalhe": "Divisão das tasks entre 6 desenvolvedores e apoio ativo nas dúvidas recorrentes"},
+    {"nome": "Adaptabilidade", "detalhe": "Com as diversas alterações no Product Backlog, ajustei ou refiz tasks conforme os requisitos evoluíram"}
+  ],
+  "tecnologias": ["HTML", "CSS", "TypeScript", "React", "Java", "MySQL", "Docker", "ESLint", "Jira", "Git", "Husky", "Spring Boot", "Spring Security"],
+  "links": [
+    {"icone": "bi-github", "texto": "GitHub", "url": "https://github.com/Janosys-Log"}
+  ]
+}
 ]

@@ -12,5 +12,12 @@
     "resumo": "Desenvolvimento de sistema web para controle documental com níveis de acesso, utilizando React e TypeScript.",
     "resultados": "Aplicação modularizada com controle de permissões por perfil.",
     "link": "https://github.com/T13rz/Janosys-Project-Akaer"
+  },
+  {
+    "tipo": "Projeto Integrador (API)",
+    "titulo":"Janosys Log - Sistema de Gestão Logistica",
+    "resumo":"Desenvolvimento de sistema web para gestão Logistica e acompanhamento de Metricas de desempenho da frota",
+    "resultados":"Sistema com Importação de arquivos .CSV, Gestão de Status de Motoristas e Dashboards interativos com métricas",
+    "link":"https://github.com/Janosys-Log"
   }
 ]
