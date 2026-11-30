@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Escola de Inovadores",
+    "instituicao": "Inova Paula Souza",
+    "categoria": "Profissionalizante",
+    "carga": "40h",
+    "ano": "2025"
+  },
+  {
+    "nome": "Introdução Ao SCRUM",
+    "instituicao": "Certificação Ágil",
+    "categoria": "Profissionalizante",
+    "carga": "6h",
+    "ano": "2025"
+  },
+  {
+    "nome": "Fundamentos em Programação com Linguagem C#",
+    "instituicao": "SENAI / Plataforma de Ensino",
+    "categoria": "Profissionalizante",
+    "carga": "120h",
+    "ano": "2022"
+  }
+]

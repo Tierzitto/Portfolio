@@ -1,0 +1,16 @@
+[
+  {
+    "tipo": "Projeto Integrador (API)",
+    "titulo": "API Codewave – Análise de Dados do Censo de SJC",
+    "resumo": "Estudo e implementação de pipeline de dados demográficos utilizando Python, Pandas e Flask para visualização de indicadores municipais.",
+    "resultados": "Dashboard interativo com filtragem dinâmica e gráficos em Plotly.",
+    "link": "https://github.com/guilhermefpo/CodeWave-1DSM-API"
+  },
+  {
+    "tipo": "Projeto Integrador (API)",
+    "titulo": "JanoSys SIGNA – Gestão de Normas e Notas Técnicas",
+    "resumo": "Desenvolvimento de sistema web para controle documental com níveis de acesso, utilizando React e TypeScript.",
+    "resultados": "Aplicação modularizada com controle de permissões por perfil.",
+    "link": "https://github.com/T13rz/Janosys-Project-Akaer"
+  }
+]

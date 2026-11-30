@@ -1,0 +1,24 @@
+{
+  "tecnicas": [
+    { "nome": "HTML5", "icone": "bi-filetype-html" },
+    { "nome": "CSS3", "icone": "bi-filetype-css" },
+    { "nome": "JavaScript", "icone": "bi-filetype-js" },
+    { "nome": "Python", "icone": "bi-filetype-py" },
+    { "nome": "MySQL", "icone": "bi-database" },
+    { "nome": "TypeScript", "icone": "bi-filetype-tsx" },
+    { "nome": "Git", "icone": "bi-git" },
+    { "nome": "Docker", "icone": "bi-boxes" },
+    { "nome": "React", "icone": "bi-box" },
+    { "nome": "AWS", "icone": "bi-amazon" }
+  ],
+  "soft": [
+    { "nome": "Comunicação", "icone": "bi-chat-dots" },
+    { "nome": "Trabalho em equipe", "icone": "bi-people" },
+    { "nome": "Organização", "icone": "bi-kanban" },
+    { "nome": "Proatividade", "icone": "bi-lightning-charge" },
+    { "nome": "Aprendizado rápido", "icone": "bi-book" },
+    { "nome": "Criatividade", "icone": "bi-lightbulb" },
+    { "nome": "Resolução de problemas", "icone": "bi-puzzle" },
+    { "nome": "Responsabilidade", "icone": "bi-shield-check" }
+  ]
+}

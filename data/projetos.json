@@ -1,0 +1,133 @@
+[
+  {
+    "id": "one-piece-bio",
+    "nome": "One Piece Bio",
+    "imagem": "./img/projetos/Pj_OP.png",
+    "categoria": "Web",
+    "desc": "Projeto de Bootcamp apresentando os principais personagens da série One Piece com interface interativa.",
+    "problema": "Organizar informações de múltiplos personagens de forma visual, rápida e responsiva sem recarregar a página.",
+    "solucao": "Criação de uma página interativa com seleção dinâmica de personagens, troca de conteúdo via manipulação do DOM e layout responsivo.",
+    "metodologia": "Desenvolvimento incremental durante bootcamp de front-end com foco em semântica HTML, estilização CSS e interatividade em JavaScript puro.",
+    "desafios": "Garantir transições suaves entre os perfis selecionados e manter o alinhamento visual em diferentes resoluções de tela.",
+    "resultados": "Aplicação publicada no GitHub Pages com navegação fluida e código organizado para fácil adição de novos personagens.",
+    "hardSkills": [
+      { "nome": "HTML5 Semântico", "detalhe": "Estruturação acessível de seções, imagens e controles de navegação." },
+      { "nome": "CSS3 Responsivo", "detalhe": "Adaptação de layout e transições visuais para desktop e dispositivos móveis." },
+      { "nome": "Manipulação do DOM", "detalhe": "Troca dinâmica de perfis e conteúdos sem recarregamento da página." }
+    ],
+    "softSkills": [
+      { "nome": "Atenção aos detalhes", "detalhe": "Cuidado com alinhamento, contraste e fidelidade visual da interface." },
+      { "nome": "Organização de código", "detalhe": "Separação clara entre estrutura, estilos e scripts para facilitar manutenção." }
+    ],
+    "tecnologias": ["HTML", "CSS", "JavaScript"],
+    "links": [
+      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/T13rz/Projeto-OnePiece" },
+      { "icone": "bi-box-arrow-up-right", "texto": "Demo", "url": "https://t13rz.github.io/Projeto-OnePiece/" }
+    ]
+  },
+  {
+    "id": "jdm-motors",
+    "nome": "JDM Motors",
+    "imagem": "./img/projetos/jdm_M.png",
+    "categoria": "Web",
+    "desc": "Página web estática temática dedicada a automóveis japoneses (JDM), com catálogo visual e seções informativas.",
+    "problema": "Apresentar modelos automotivos clássicos em uma vitrine digital limpa, moderna e adaptável a dispositivos móveis.",
+    "solucao": "Estruturação de landing page responsiva utilizando o sistema de grid e componentes do Bootstrap 5 combinados com CSS customizado.",
+    "metodologia": "Prototipação de layout, construção modular de seções e testes de responsividade em múltiplos viewports.",
+    "desafios": "Equilibrar imagens de alta resolução com carregamento rápido e manter consistência tipográfica em telas menores.",
+    "resultados": "Site estático publicado na Vercel com carregamento ágil e layout responsivo.",
+    "hardSkills": [
+      { "nome": "Bootstrap 5", "detalhe": "Uso do sistema de grid, cards e barra de navegação responsiva." },
+      { "nome": "CSS Customizado", "detalhe": "Sobrescrita de estilos padrão para criar identidade visual temática." },
+      { "nome": "Deploy na Vercel", "detalhe": "Publicação contínua de aplicação estática com entrega rápida." }
+    ],
+    "softSkills": [
+      { "nome": "Planejamento de layout", "detalhe": "Definição de hierarquia visual antes da codificação das seções." },
+      { "nome": "Gestão de tempo", "detalhe": "Entrega das etapas de prototipação e publicação dentro do prazo." }
+    ],
+    "tecnologias": ["HTML", "CSS", "Bootstrap5"],
+    "links": [
+      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/t13rz/ds2" },
+      { "icone": "bi-box-arrow-up-right", "texto": "Demo", "url": "https://ds2-one.vercel.app/" }
+    ]
+  },
+  {
+    "id": "api-codewave",
+    "nome": "API Codewave",
+    "imagem": "./img/projetos/API_1S.png",
+    "categoria": "Projeto Academico",
+    "desc": "Levantamento e visualização de dados do Censo em São José dos Campos com filtragem e gráficos interativos.",
+    "problema": "Dados públicos do Censo possuem grande volume e baixa acessibilidade visual para análise rápida de indicadores regionais.",
+    "solucao": "Pipeline de tratamento de dados com Pandas integrado a uma aplicação web Flask com gráficos interativos em Plotly e persistência em MySQL.",
+    "metodologia": "Desenvolvimento ágil em equipe (SCRUM) no 1º semestre de DSM, com sprints semanais de entrega e validação.",
+    "desafios": "Limpeza e normalização de planilhas extensas do Censo e integração eficiente entre o backend Python/Flask e o banco MySQL.",
+    "resultados": "Dashboard funcional capaz de filtrar indicadores demográficos de São José dos Campos e gerar visualizações dinâmicas.",
+    "hardSkills": [
+      { "nome": "Pandas & Python", "detalhe": "Limpeza, filtragem e agregação de grandes bases de dados do Censo." },
+      { "nome": "Flask & MySQL", "detalhe": "Construção de rotas web e integração com banco de dados relacional." },
+      { "nome": "Plotly", "detalhe": "Geração de gráficos interativos para análise visual dos indicadores." }
+    ],
+    "softSkills": [
+      { "nome": "Trabalho em equipe (SCRUM)", "detalhe": "Divisão de tarefas em sprints semanais e alinhamento constante com o grupo." },
+      { "nome": "Resolução de problemas", "detalhe": "Investigação e correção de inconsistências nos dados brutos do Censo." }
+    ],
+    "tecnologias": ["HTML", "CSS", "Python", "Pandas", "Plotly", "Flask", "MySQL"],
+    "links": [
+      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/guilhermefpo/CodeWave-1DSM-API" }
+    ]
+  },
+  {
+    "id": "janosys-signa",
+    "nome": "JanoSys SIGNA",
+    "imagem": "./img/projetos/Signa.png",
+    "categoria": "Projeto Academico",
+    "desc": "Sistema de gerenciamento de normas e notas técnicas com controle de níveis de acesso.",
+    "problema": "Necessidade de centralizar, versionar e controlar o acesso a normas e documentos técnicos internos de forma segura.",
+    "solucao": "Aplicação web desenvolvida em React e TypeScript com interface componentizada e fluxo de permissões por perfil de usuário.",
+    "metodologia": "Trabalho em equipe utilizando metodologia ágil SCRUM, controle de versão com Git e revisão contínua de código.",
+    "desafios": "Modelar o controle de acesso por níveis de permissão e manter a tipagem estrita em TypeScript nos componentes de formulário.",
+    "resultados": "Sistema organizado para gestão documental, reduzindo retrabalho na consulta e atualização de normas.",
+    "hardSkills": [
+      { "nome": "React", "detalhe": "Criação de componentes reutilizáveis e gerenciamento de estado da interface." },
+      { "nome": "TypeScript", "detalhe": "Tipagem estrita de props, formulários e regras de permissão." },
+      { "nome": "Controle de Acesso", "detalhe": "Implementação de fluxos distintos conforme o nível de permissão do usuário." }
+    ],
+    "softSkills": [
+      { "nome": "Colaboração em equipe", "detalhe": "Integração de código via Git com revisão mútua entre integrantes." },
+      { "nome": "Pensamento analítico", "detalhe": "Mapeamento dos requisitos de negócio para regras claras de acesso." }
+    ],
+    "tecnologias": ["HTML", "CSS", "TypeScript", "React"],
+    "links": [
+      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/T13rz/Janosys-Project-Akaer" }
+    ]
+  },
+   {
+    "id": "JanosLog",
+    "nome": "JanoSys - JanosLog",
+    "imagem": "./img/projetos/Janoslog.png",
+    "categoria": "Projeto Academico",
+    "desc": "Sistema de gerenciamento de normas e notas técnicas com controle de níveis de acesso.",
+    "problema": "Necessidade de centralizar, versionar e controlar o acesso a normas e documentos técnicos internos de forma segura.",
+    "solucao": "Aplicação web desenvolvida em React e TypeScript com interface componentizada e fluxo de permissões por perfil de usuário.",
+    "metodologia": "Trabalho em equipe utilizando metodologia ágil SCRUM, controle de versão com Git e revisão contínua de código.",
+    "desafios": "Modelar o controle de acesso por níveis de permissão e manter a tipagem estrita em TypeScript nos componentes de formulário.",
+    "resultados": "Sistema organizado para gestão documental, reduzindo retrabalho na consulta e atualização de normas.",
+    "hardSkills": [
+      {"nome": "Java", "detalhe": "Implementação de um sistema de Microserviços e rotas de API com Endpoint"},
+      {"nome": "Docker", "detalhe": "Implementação dos Microserviços de forma mais simples para auxiliar na integração" },
+      {"nome": "Spring-Security", "detalhe": "Implementação de Sistema JWT" },
+      {"nome": "Jira", "detalhe": "Criação de Sprints, Tasks, Épicos, acompanhamento de Burndown"}
+    ],
+    "softSkills": [
+      {"nome": "Comunicação Interpessoal", "detalhe": "Devido a problemas na comunicação entre os integrantes do time, busquei e abordei diversas formas de comuinicação para manter meus pares informados sobre o que deve ser feito de forma limpa"},
+      {"nome": "Resolução de Problemas", "detalhe": "Durante uma das Sprints percebi que algumas das Tasks atribuidas geravam dependência entre os desenvolvedores e as reorganizei de forma que retirasse essa dependência e não afetasse as tarefas que já estavam em andamento" },
+      {"nome": "Organização e Planejamento", "detalhe": "Adquirida a partir da experiência quebrando User Storys, gerando tasks e acompanhando o burndown"},
+      {"nome": "Trabalho em equipe", "detalhe": "Realizando a divisão das tasks entre 6 desenvolvedores e auxiliando ativamente nas duvidas recorrentes"},
+      {"nome": "Adaptabilidade", "detalhe":"Devido a diversas alterações no Backlog do Produto foi necessário ajustar ou refazer algumas tasks conforme os requisitos do projeto evoluiram"}
+    ],
+    "tecnologias": ["HTML", "CSS", "TypeScript", "React", "Java", "MySQL", "Docker","ESlint", "Jira", "Git", "Husky", "Spring-Boot", "Spring-Security"],
+    "links": [
+      { "icone": "bi-github", "texto": "GitHub", "url": "https://github.com/Janosys-Log"}
+    ]
+  }
+]

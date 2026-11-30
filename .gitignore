@@ -1,0 +1,4 @@
+#Ignorar por completo:
+.env
+node_modules/
+prisma/migrations/

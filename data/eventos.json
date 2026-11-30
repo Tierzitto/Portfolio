@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Escola de Inovadores – Inova Paula Souza",
+    "categoria": "Eventos da Instituição",
+    "participacao": "Participante – Trilha de Inovação e Empreendedorismo",
+    "periodo": "2025",
+    "local": "Fatec Prof. Jessen Vidal / Centro Paula Souza",
+    "descricao": "Programa de capacitação voltado à ideação de negócios de base tecnológica, modelagem de soluções e validação de projetos inovadores.",
+    "destaques": [
+      "Desenvolvimento de proposta de solução tecnológica em equipe",
+      "Carga horária de 40h com mentorias práticas"
+    ]
+  },
+  {
+    "nome": "Semana de Tecnologia & Workshops Acadêmicos",
+    "categoria": "Palestras e Workshops",
+    "participacao": "Ouvinte e Participante",
+    "periodo": "2025",
+    "local": "Fatec Prof. Jessen Vidal",
+    "descricao": "Participação em palestras e oficinas técnicas sobre desenvolvimento web, metodologias ágeis e mercado de tecnologia.",
+    "destaques": [
+      "Atualização sobre boas práticas de engenharia de software e SCRUM",
+      "Networking com profissionais e estudantes da área de TI"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Desenvolvimento de Software Multiplataforma",
+    "org": "Fatec Prof. Jessen Vidal",
+    "periodo": "2025 – Atualmente",
+    "desc": "Programação web, banco de dados, redes, engenharia de software e lógica de programação."
+  },
+  {
+    "titulo": "Técnico em Redes de Computadores",
+    "org": "Escola SENAI Santos Dumont",
+    "periodo": "2020 – 2021",
+    "desc": "Infraestrutura de redes, protocolos, servidores e lógica de programação."
+  },
+  {
+    "titulo": "Ensino Médio",
+    "org": "E.E Lourdes Maria de Camargo",
+    "periodo": "2017 – 2019",
+    "desc": ""
+  }
+]
